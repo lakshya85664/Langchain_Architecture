@@ -1,0 +1,16 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.9, pytest-9.2.0, pluggy-1.7.0 -- E:\Tayana_Projects\Langchain_For_Agent_Engineering\Langchain_Architecture\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: E:\Tayana_Projects\Langchain_For_Agent_Engineering\Langchain_Architecture
+plugins: anyio-4.16.0, langsmith-0.16.10
+collecting ... collected 7 items
+
+tests/integration/test_architecture_flow.py::test_complete_architecture_flow PASSED [ 14%]
+tests/integration/test_architecture_flow.py::test_architecture_flow_with_custom_documents PASSED [ 28%]
+tests/integration/test_architecture_flow.py::test_architecture_rejects_empty_question PASSED [ 42%]
+tests/unit/test_answer.py::test_answer_returns_expected_fields PASSED    [ 57%]
+tests/unit/test_answer.py::test_answer_uses_retrieved_context PASSED     [ 71%]
+tests/unit/test_answer.py::test_empty_question_raises_error PASSED       [ 85%]
+tests/unit/test_answer.py::test_whitespace_question_raises_error PASSED  [100%]
+
+============================== 7 passed in 0.29s ==============================
