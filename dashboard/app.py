@@ -1,8 +1,18 @@
 
+import sys
+from pathlib import Path
+
+# Add the project's src directory to Python's module search path.
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+SRC_PATH = PROJECT_ROOT / "src"
+
+if str(SRC_PATH) not in sys.path:
+    sys.path.insert(0, str(SRC_PATH))
+
 import streamlit as st
 
-from src.architecture.infrastructure.fakes import FakeModel, FakeRetriever
-from src.architecture.orchestration.service import ArchitectureService
+from architecture.infrastructure.fakes import FakeModel, FakeRetriever
+from architecture.orchestration.service import ArchitectureService
 
 
 st.set_page_config(
